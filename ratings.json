@@ -1,0 +1,152 @@
+{
+ "NVDA": {
+  "ratings": {
+   "sb": null,
+   "b": 35,
+   "h": 9,
+   "s": 1,
+   "ss": null
+  },
+  "target": null,
+  "src": {
+   "what": "Analyst ratings",
+   "title": "Google Finance",
+   "url": "https://www.google.com/finance/quote/NVDA:NASDAQ/analysis"
+  }
+ },
+ "AAPL": {
+  "ratings": {
+   "sb": 6,
+   "b": 20,
+   "h": 12,
+   "s": 3,
+   "ss": 3
+  },
+  "target": 350.33,
+  "src": {
+   "what": "Analyst ratings",
+   "title": "24/7 Wall St., Dec 16",
+   "url": "https://247wallst.com/investing/2026/12/16/apple-crashed-8-over-a-month-30-gains-lie-ahead-per-this-team-of-pro-analysts/"
+  }
+ },
+ "MSFT": {
+  "ratings": {
+   "sb": null,
+   "b": 55,
+   "h": 3,
+   "s": 0,
+   "ss": null
+  },
+  "target": 636.55,
+  "src": {
+   "what": "Analyst ratings",
+   "title": "24/7 Wall St., Dec 17",
+   "url": "https://247wallst.com/investing/2026/12/17/microsoft-has-55-buy-ratings-and-no-sells-jpmorgan-says-the-selloff-is-a-buying-opportunity/"
+  }
+ },
+ "GOOGL": {
+  "ratings": {
+   "sb": null,
+   "b": 23,
+   "h": 5,
+   "s": 0,
+   "ss": null
+  },
+  "target": 404.79,
+  "src": {
+   "what": "Analyst ratings",
+   "title": "Benzinga",
+   "url": "https://www.benzinga.com/quote/GOOGL/price-targets"
+  }
+ },
+ "AMZN": {
+  "ratings": {
+   "sb": 46,
+   "b": 14,
+   "h": 3,
+   "s": 0,
+   "ss": 0
+  },
+  "target": 327.2,
+  "src": {
+   "what": "Analyst ratings",
+   "title": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/amzn/forecast/"
+  }
+ },
+ "OXY": {
+  "ratings": {
+   "sb": null,
+   "b": 8,
+   "h": 13,
+   "s": 0,
+   "ss": null
+  },
+  "target": null,
+  "src": {
+   "what": "Analyst ratings",
+   "title": "Google Finance",
+   "url": "https://www.google.com/finance/quote/OXY:NYSE/analysis"
+  }
+ },
+ "LMT": {
+  "ratings": {
+   "sb": 1,
+   "b": 11,
+   "h": 9,
+   "s": 1,
+   "ss": 0
+  },
+  "target": 652.5,
+  "src": {
+   "what": "Analyst ratings",
+   "title": "MarketBeat via Defense World, Dec 17",
+   "url": "https://www.defenseworld.net/2026/12/17/lockheed-martin-nyselmt-shares-cross-below-fifty-day-moving-average-after-analyst-downgrade.html"
+  }
+ },
+ "WMT": {
+  "ratings": {
+   "sb": 28,
+   "b": 10,
+   "h": 5,
+   "s": 0,
+   "ss": 1
+  },
+  "target": 136.8,
+  "src": {
+   "what": "Analyst ratings",
+   "title": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/wmt/forecast/"
+  }
+ },
+ "JNJ": {
+  "ratings": {
+   "sb": 1,
+   "b": 16,
+   "h": 7,
+   "s": 0,
+   "ss": 0
+  },
+  "target": 280.68,
+  "src": {
+   "what": "Analyst ratings",
+   "title": "MarketBeat, Dec 13",
+   "url": "https://www.marketbeat.com/instant-alerts/consensus-johnson-johnson-nyse-jnj-stock-rated-moderate-buy-by-sell-side-analysts-2026-12-13/"
+  }
+ },
+ "KO": {
+  "ratings": {
+   "sb": null,
+   "b": 20,
+   "h": 5,
+   "s": 0,
+   "ss": null
+  },
+  "target": 98.64,
+  "src": {
+   "what": "Analyst ratings",
+   "title": "MarketBeat, Dec 22",
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-coca-cola-nyse-ko-given-new-10500-price-target-at-ubs-group-2026-12-22/"
+  }
+ }
+}
