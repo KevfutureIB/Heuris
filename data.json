@@ -11,38 +11,6 @@
    "url": "https://rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article"
   }
  ],
- "pins": [
-  {
-   "t": "Strait of Hormuz",
-   "lat": 26.6,
-   "lon": 56.3,
-   "f": "hormuz"
-  },
-  {
-   "t": "Federal Reserve",
-   "lat": 38.9,
-   "lon": -77,
-   "f": "fed"
-  },
-  {
-   "t": "Taiwan chips",
-   "lat": 24,
-   "lon": 121,
-   "f": "chips"
-  },
-  {
-   "t": "Tokyo bonds",
-   "lat": 35.7,
-   "lon": 139.7,
-   "f": "yields"
-  },
-  {
-   "t": "El Niño",
-   "lat": 0,
-   "lon": -140,
-   "f": "elnino"
-  }
- ],
  "findings": [
   {
    "id": "hormuz",
@@ -99,7 +67,38 @@
      "title": "Rigzone, Dec 23",
      "url": "https://rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article"
     }
-   ]
+   ],
+   "c": "#ff7a2f",
+   "cam": [
+    26.4,
+    56.4
+   ],
+   "place": "Strait of Hormuz",
+   "labels": [
+    [
+     "Iran",
+     31.5,
+     55
+    ],
+    [
+     "Oman",
+     21.6,
+     57.2
+    ],
+    [
+     "Saudi Arabia",
+     24,
+     46
+    ],
+    [
+     "UAE",
+     23.6,
+     54
+    ]
+   ],
+   "big": "$90.65",
+   "bigl": "a barrel of Brent oil, Dec 23",
+   "keep": "It ranks first because oil touches almost everything: fuel, freight, plastics, flights and inflation itself."
   },
   {
    "id": "fed",
@@ -154,10 +153,26 @@
      "title": "StockAnalysis, PCE report",
      "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
     }
-   ]
+   ],
+   "c": "#ffc247",
+   "cam": [
+    38.9,
+    -77
+   ],
+   "place": "Federal Reserve",
+   "labels": [
+    [
+     "Chicago",
+     41.9,
+     -87.6
+    ]
+   ],
+   "big": "3.4%",
+   "bigl": "core inflation, the highest since 2023",
+   "keep": "Interest rates set the price of money, so this one reaches every company that borrows and every stock you value."
   },
   {
-   "id": "chips",
+   "id": "ai-chips",
    "title": "Congress voted to cut China off from more AI chips. The president has not decided",
    "what": "The House sent the export bill to the president on Dec 21. Nvidia fell 4.6% the next day, then won back 4.4% on Dec 23. President Trump told the Wall Street Journal it could drive chip stocks \"down very substantially\" and has not said whether he will sign. The OECD lists a sharp market repricing among its main risks.",
    "score": {
@@ -216,7 +231,33 @@
      "title": "OECD outlook",
      "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef.html"
     }
-   ]
+   ],
+   "c": "#35d6ff",
+   "cam": [
+    23.8,
+    121
+   ],
+   "place": "Taiwan",
+   "labels": [
+    [
+     "China",
+     30,
+     108
+    ],
+    [
+     "Philippines",
+     16,
+     121
+    ],
+    [
+     "Japan",
+     35.5,
+     137
+    ]
+   ],
+   "big": "−4.6%",
+   "bigl": "Nvidia in one day, Dec 22",
+   "keep": "A handful of chip and AI companies carry a large share of the index, so when they fall, index funds fall too."
   },
   {
    "id": "tariffs",
@@ -263,7 +304,23 @@
      "title": "Holland & Knight, court ruling",
      "url": "https://www.hklaw.com/en/insights/publications/2026/02/supreme-court-strikes-down-ieepa-tariffs"
     }
-   ]
+   ],
+   "c": "#ff4d97",
+   "cam": [
+    33.7,
+    -118.2
+   ],
+   "place": "Port of Los Angeles",
+   "labels": [
+    [
+     "Mexico",
+     26,
+     -104
+    ]
+   ],
+   "big": "11.8%",
+   "bigl": "average US tariff projected for year end",
+   "keep": "Tariffs land on store prices, so they can feed risk number two, inflation."
   },
   {
    "id": "china",
@@ -318,7 +375,28 @@
      "title": "Seoul Economic Daily",
      "url": "https://en.sedaily.com/world/2026/12/15/chinas-exports-jump-30-percent-but-consumption-stalls"
     }
-   ]
+   ],
+   "c": "#ff5548",
+   "cam": [
+    31.2,
+    121.4
+   ],
+   "place": "Shanghai",
+   "labels": [
+    [
+     "Beijing",
+     39.9,
+     116.4
+    ],
+    [
+     "Hong Kong",
+     22.3,
+     114.2
+    ]
+   ],
+   "big": "−22.1%",
+   "bigl": "property development, January to November",
+   "keep": "China buys huge amounts of metal and fuel, so a deeper slump would reach miners and factories everywhere."
   },
   {
    "id": "yields",
@@ -373,7 +451,17 @@
      "title": "Eco3min, record highs",
      "url": "https://eco3min.fr/en/japan-30-year-bond-yield-record-highs/"
     }
-   ]
+   ],
+   "c": "#a98bff",
+   "cam": [
+    35.7,
+    139.7
+   ],
+   "place": "Tokyo",
+   "labels": [],
+   "big": "5.03%",
+   "bigl": "US 10 year Treasury yield",
+   "keep": "Mortgages, company loans and stock valuations are all priced off this number."
   },
   {
    "id": "credit",
@@ -422,7 +510,17 @@
      "title": "Benzinga, citing Reuters",
      "url": "https://www.benzinga.com/markets/private-markets/26/12/63891438/blackstone-investors-keep-heading-for-the-exit-as-redemption-requests-hit-9"
     }
-   ]
+   ],
+   "c": "#6f9bff",
+   "cam": [
+    40.7,
+    -74
+   ],
+   "place": "New York",
+   "labels": [],
+   "big": "10.5%",
+   "bigl": "of shares investors asked to pull in Q2",
+   "keep": "Trouble in private loans is hard to see from outside, so it tends to surface late."
   },
   {
    "id": "elnino",
@@ -471,7 +569,17 @@
      "title": "OECD assessment",
      "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/general-assessment-of-the-macroeconomic-situation_295642a8.html"
     }
-   ]
+   ],
+   "c": "#2fdcb8",
+   "cam": [
+    0,
+    -150
+   ],
+   "place": "Equatorial Pacific",
+   "labels": [],
+   "big": "+23.6%",
+   "bigl": "sugar prices over the past year",
+   "keep": "Food prices feed inflation, which feeds straight back into risk number two."
   }
  ],
  "calendar": [
