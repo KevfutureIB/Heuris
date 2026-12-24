@@ -1,0 +1,693 @@
+{
+ "asOf": "2026-12-23",
+ "tapeNote": "Close, Wednesday Dec 23, 2026",
+ "tapeSrc": [
+  {
+   "title": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/"
+  },
+  {
+   "title": "Rigzone, oil",
+   "url": "https://rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article"
+  }
+ ],
+ "findings": [
+  {
+   "id": "hormuz",
+   "title": "Tanker attacks are keeping the Strait of Hormuz choked",
+   "what": "Brent oil jumped 3.6% on Dec 22 as attacks on ships around the strait intensified. It gave that back on Dec 23, settling at $90.65, after President Trump said he had no immediate plan to strike Iran. The US energy agency says Middle East output still shut in rose again in November.",
+   "score": {
+    "reach": 5,
+    "impact": 5,
+    "now": 5
+   },
+   "bars": {
+    "label": "Middle East oil shut in, million barrels a day",
+    "unit": "",
+    "items": [
+     {
+      "l": "May, the peak",
+      "v": 10.9
+     },
+     {
+      "l": "October",
+      "v": 1.8
+     },
+     {
+      "l": "November",
+      "v": 3.2
+     }
+    ]
+   },
+   "chain": [
+    "Ships are attacked near the strait",
+    "Less Gulf oil gets out",
+    "Fuel and freight cost more",
+    "Oil producers gain, fuel buyers lose"
+   ],
+   "up": [
+    "Energy"
+   ],
+   "down": [
+    "Consumer Discretionary",
+    "Industrials",
+    "Materials"
+   ],
+   "next": "EIA updates its oil forecast on Jan 12. Its current call is Brent near $85 on average in 2027.",
+   "sources": [
+    {
+     "title": "EIA December outlook",
+     "url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf"
+    },
+    {
+     "title": "Rigzone, Dec 22",
+     "url": "https://rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article"
+    },
+    {
+     "title": "Rigzone, Dec 23",
+     "url": "https://rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article"
+    }
+   ],
+   "c": "#ff7a2f",
+   "cam": [
+    26.4,
+    56.4
+   ],
+   "place": "Strait of Hormuz",
+   "labels": [
+    [
+     "Iran",
+     31.5,
+     55
+    ],
+    [
+     "Oman",
+     21.6,
+     57.2
+    ],
+    [
+     "Saudi Arabia",
+     24,
+     46
+    ],
+    [
+     "UAE",
+     23.6,
+     54
+    ]
+   ],
+   "big": "$90.65",
+   "bigl": "a barrel of Brent oil, Dec 23",
+   "keep": "It ranks first because oil touches almost everything: fuel, freight, plastics, flights and inflation itself."
+  },
+  {
+   "id": "fed",
+   "title": "Inflation is still climbing at its core, and the Fed is raising rates",
+   "what": "Core PCE, the inflation gauge the Fed watches, hit 3.4% in November, the highest since 2023. Two weeks earlier the Fed voted 12 to 0 to raise rates to a range of 4.00% to 4.25%, its second increase of 2026. Its own projections point to about 4.6% by the end of 2027.",
+   "score": {
+    "reach": 5,
+    "impact": 4,
+    "now": 5
+   },
+   "bars": {
+    "label": "Inflation over the past year, November",
+    "unit": "%",
+    "items": [
+     {
+      "l": "All prices (PCE)",
+      "v": 3.8
+     },
+     {
+      "l": "Core, without food and energy",
+      "v": 3.4
+     },
+     {
+      "l": "The Fed's target",
+      "v": 2
+     }
+    ]
+   },
+   "chain": [
+    "Prices keep rising too fast",
+    "The Fed lifts rates",
+    "Borrowing costs more",
+    "Future profits are worth less today"
+   ],
+   "up": [],
+   "down": [
+    "Real Estate",
+    "Utilities",
+    "Consumer Discretionary"
+   ],
+   "next": "December CPI on Jan 13, then the Fed decides on Jan 27.",
+   "sources": [
+    {
+     "title": "CNBC, Fed decision",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    },
+    {
+     "title": "KPMG, Fed analysis",
+     "url": "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html"
+    },
+    {
+     "title": "StockAnalysis, PCE report",
+     "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+    }
+   ],
+   "c": "#ffc247",
+   "cam": [
+    38.9,
+    -77
+   ],
+   "place": "Federal Reserve",
+   "labels": [
+    [
+     "Chicago",
+     41.9,
+     -87.6
+    ]
+   ],
+   "big": "3.4%",
+   "bigl": "core inflation, the highest since 2023",
+   "keep": "Interest rates set the price of money, so this one reaches every company that borrows and every stock you value."
+  },
+  {
+   "id": "ai-chips",
+   "title": "Congress voted to cut China off from more AI chips. The president has not decided",
+   "what": "The House sent the export bill to the president on Dec 21. Nvidia fell 4.6% the next day, then won back 4.4% on Dec 23. President Trump told the Wall Street Journal it could drive chip stocks \"down very substantially\" and has not said whether he will sign. The OECD lists a sharp market repricing among its main risks.",
+   "score": {
+    "reach": 4,
+    "impact": 5,
+    "now": 4
+   },
+   "bars": {
+    "label": "Two days of chip nerves",
+    "unit": "%",
+    "items": [
+     {
+      "l": "Nvidia, Dec 22",
+      "v": -4.6
+     },
+     {
+      "l": "Nvidia, Dec 23",
+      "v": 4.36
+     },
+     {
+      "l": "Philadelphia chip index, Dec 22",
+      "v": -4.57
+     },
+     {
+      "l": "Philadelphia chip index, Dec 23",
+      "v": 1.75
+     }
+    ]
+   },
+   "chain": [
+    "Chip sales to China are restricted",
+    "Chipmakers lose a customer",
+    "Investors question AI prices",
+    "The biggest index weights fall first"
+   ],
+   "up": [],
+   "down": [
+    "Information Technology",
+    "Communication Services"
+   ],
+   "next": "The president signs, vetoes or waits. No date is set.",
+   "sources": [
+    {
+     "title": "CNBC, will he sign",
+     "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+    },
+    {
+     "title": "NBC News, House vote",
+     "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+    },
+    {
+     "title": "Yahoo Finance, Trump quote",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-133315249.html"
+    },
+    {
+     "title": "OECD outlook",
+     "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef.html"
+    }
+   ],
+   "c": "#35d6ff",
+   "cam": [
+    23.8,
+    121
+   ],
+   "place": "Taiwan",
+   "labels": [
+    [
+     "China",
+     30,
+     108
+    ],
+    [
+     "Philippines",
+     16,
+     121
+    ],
+    [
+     "Japan",
+     35.5,
+     137
+    ]
+   ],
+   "big": "−4.6%",
+   "bigl": "Nvidia in one day, Dec 22",
+   "keep": "A handful of chip and AI companies carry a large share of the index, so when they fall, index funds fall too."
+  },
+  {
+   "id": "tariffs",
+   "title": "Tariffs changed their legal name, not their size",
+   "what": "The Supreme Court struck down the emergency tariffs in February. A temporary surcharge replaced them, expired on July 24, and was followed by new Section 301 tariffs. Yale's Budget Lab put the average rate at 11.0% in its August update, on course for 11.8% by year end. We found no newer Yale figure.",
+   "score": {
+    "reach": 4,
+    "impact": 3,
+    "now": 4
+   },
+   "bars": {
+    "label": "Average US tariff rate, Yale Budget Lab",
+    "unit": "%",
+    "items": [
+     {
+      "l": "August 2026",
+      "v": 11
+     },
+     {
+      "l": "Projected end of 2026",
+      "v": 11.8
+     }
+    ]
+   },
+   "chain": [
+    "Imports are taxed",
+    "Importers pay first",
+    "Prices rise or margins shrink",
+    "Retailers and manufacturers feel it"
+   ],
+   "up": [],
+   "down": [
+    "Consumer Discretionary",
+    "Industrials",
+    "Consumer Staples"
+   ],
+   "next": "Court fights over refunds and the replacement tariffs. No fixed date.",
+   "sources": [
+    {
+     "title": "Yale Budget Lab",
+     "url": "https://budgetlab.yale.edu/research/state-us-tariffs"
+    },
+    {
+     "title": "Holland & Knight, court ruling",
+     "url": "https://www.hklaw.com/en/insights/publications/2026/02/supreme-court-strikes-down-ieepa-tariffs"
+    }
+   ],
+   "c": "#ff4d97",
+   "cam": [
+    33.7,
+    -118.2
+   ],
+   "place": "Port of Los Angeles",
+   "labels": [
+    [
+     "Mexico",
+     26,
+     -104
+    ]
+   ],
+   "big": "11.8%",
+   "bigl": "average US tariff projected for year end",
+   "keep": "Tariffs land on store prices, so they can feed risk number two, inflation."
+  },
+  {
+   "id": "china",
+   "title": "China's shoppers and builders have stalled",
+   "what": "November data missed forecasts for both retail sales and factory output. Investment for the year to November fell 8.9%, and property development fell 22.1%. Exports are still strong, which adds to trade friction elsewhere.",
+   "score": {
+    "reach": 4,
+    "impact": 3,
+    "now": 3
+   },
+   "bars": {
+    "label": "China, change from a year earlier",
+    "unit": "%",
+    "items": [
+     {
+      "l": "Factory output, November",
+      "v": 4.6
+     },
+     {
+      "l": "Retail sales, November",
+      "v": 0.5
+     },
+     {
+      "l": "Investment, Jan to Nov",
+      "v": -8.9
+     },
+     {
+      "l": "Property development, Jan to Nov",
+      "v": -22.1
+     }
+    ]
+   },
+   "chain": [
+    "Home values keep falling",
+    "Families spend less",
+    "China buys fewer metals and goods",
+    "Global miners and brands sell less"
+   ],
+   "up": [],
+   "down": [
+    "Materials",
+    "Consumer Discretionary",
+    "Industrials"
+   ],
+   "next": "December activity data, expected in mid January.",
+   "sources": [
+    {
+     "title": "CNBC, Dec 15",
+     "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+    },
+    {
+     "title": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/15/chinas-exports-jump-30-percent-but-consumption-stalls"
+    }
+   ],
+   "c": "#ff5548",
+   "cam": [
+    31.2,
+    121.4
+   ],
+   "place": "Shanghai",
+   "labels": [
+    [
+     "Beijing",
+     39.9,
+     116.4
+    ],
+    [
+     "Hong Kong",
+     22.3,
+     114.2
+    ]
+   ],
+   "big": "−22.1%",
+   "bigl": "property development, January to November",
+   "keep": "China buys huge amounts of metal and fuel, so a deeper slump would reach miners and factories everywhere."
+  },
+  {
+   "id": "yields",
+   "title": "Long term borrowing costs are high on both sides of the Pacific",
+   "what": "The US 10 year Treasury yield is holding above 5%. Japan's 30 year yield set a record in October and still cleared 3.9% at its December auction. High safe yields pull money away from stocks and make government debt more expensive to carry.",
+   "score": {
+    "reach": 4,
+    "impact": 3,
+    "now": 2
+   },
+   "bars": {
+    "label": "Government bond yields",
+    "unit": "%",
+    "items": [
+     {
+      "l": "US 10 year, Dec 23",
+      "v": 5.03
+     },
+     {
+      "l": "Japan 30 year, October record",
+      "v": 4.168
+     },
+     {
+      "l": "Japan 30 year, Dec 8 auction",
+      "v": 3.931
+     }
+    ]
+   },
+   "chain": [
+    "Investors demand higher yields",
+    "Mortgages and loans reprice",
+    "Safe bonds compete with stocks",
+    "Debt heavy companies suffer most"
+   ],
+   "up": [],
+   "down": [
+    "Real Estate",
+    "Utilities",
+    "Financials"
+   ],
+   "next": "The Fed decision on Jan 27.",
+   "sources": [
+    {
+     "title": "CNBC, Treasury yields",
+     "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+    },
+    {
+     "title": "Japan Ministry of Finance",
+     "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261208.htm"
+    },
+    {
+     "title": "Eco3min, record highs",
+     "url": "https://eco3min.fr/en/japan-30-year-bond-yield-record-highs/"
+    }
+   ],
+   "c": "#a98bff",
+   "cam": [
+    35.7,
+    139.7
+   ],
+   "place": "Tokyo",
+   "labels": [],
+   "big": "5.03%",
+   "bigl": "US 10 year Treasury yield",
+   "keep": "Mortgages, company loans and stock valuations are all priced off this number."
+  },
+  {
+   "id": "credit",
+   "title": "Private credit investors want out faster than funds will pay",
+   "what": "Moody's says investors in private lending funds asked to withdraw 10.5% of shares in the second quarter and received 4.4%. Blackstone's flagship fund drew requests for about 9% in the fourth quarter against a 5% cap, down from roughly 10% the quarter before. So the pressure is real, but easing there.",
+   "score": {
+    "reach": 2,
+    "impact": 3,
+    "now": 3
+   },
+   "bars": {
+    "label": "Share of fund investors asked for and got",
+    "unit": "%",
+    "items": [
+     {
+      "l": "Requested, Q2 average",
+      "v": 10.5
+     },
+     {
+      "l": "Paid out, Q2 average",
+      "v": 4.4
+     },
+     {
+      "l": "Requested, Blackstone fund Q4",
+      "v": 9
+     }
+    ]
+   },
+   "chain": [
+    "Borrowers strain under high rates",
+    "Investors ask for cash",
+    "Funds cap withdrawals",
+    "Lenders and asset managers lose trust"
+   ],
+   "up": [],
+   "down": [
+    "Financials"
+   ],
+   "next": "First quarter withdrawal windows in early 2027.",
+   "sources": [
+    {
+     "title": "Moody's",
+     "url": "https://www.moodys.com/web/en/us/insights/credit-risk/private-credit/private-credit-risk-four-signals-below-the-headline.html"
+    },
+    {
+     "title": "Benzinga, citing Reuters",
+     "url": "https://www.benzinga.com/markets/private-markets/26/12/63891438/blackstone-investors-keep-heading-for-the-exit-as-redemption-requests-hit-9"
+    }
+   ],
+   "c": "#6f9bff",
+   "cam": [
+    40.7,
+    -74
+   ],
+   "place": "New York",
+   "labels": [],
+   "big": "10.5%",
+   "bigl": "of shares investors asked to pull in Q2",
+   "keep": "Trouble in private loans is hard to see from outside, so it tends to surface late."
+  },
+  {
+   "id": "elnino",
+   "title": "A very strong El Niño could lift food prices next year",
+   "what": "World food prices eased 1.3% in November but sit 5.4% above a year ago, led by sugar and vegetable oil. The UN food agency expects a smaller rice crop, partly from El Niño weather. Record grain stocks are a cushion, which is why this ranks last.",
+   "score": {
+    "reach": 2,
+    "impact": 2,
+    "now": 3
+   },
+   "bars": {
+    "label": "Food prices, change from a year earlier",
+    "unit": "%",
+    "items": [
+     {
+      "l": "Sugar",
+      "v": 23.6
+     },
+     {
+      "l": "Vegetable oil",
+      "v": 20.2
+     },
+     {
+      "l": "All food",
+      "v": 5.4
+     }
+    ]
+   },
+   "chain": [
+    "The Pacific warms",
+    "Rain shifts away from key crops",
+    "Harvests shrink",
+    "Food makers pay more"
+   ],
+   "up": [],
+   "down": [
+    "Consumer Staples"
+   ],
+   "next": "The next UN food price index on Jan 8.",
+   "sources": [
+    {
+     "title": "FAO via ReliefWeb",
+     "url": "https://reliefweb.int/report/world/fao-food-price-index-declines-november-led-maize-and-sugar-prices"
+    },
+    {
+     "title": "OECD assessment",
+     "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/general-assessment-of-the-macroeconomic-situation_295642a8.html"
+    }
+   ],
+   "c": "#2fdcb8",
+   "cam": [
+    0,
+    -150
+   ],
+   "place": "Equatorial Pacific",
+   "labels": [],
+   "big": "+23.6%",
+   "bigl": "sugar prices over the past year",
+   "keep": "Food prices feed inflation, which feeds straight back into risk number two."
+  }
+ ],
+ "calendar": [
+  {
+   "d": "2027-01-08",
+   "t": "US jobs report",
+   "w": "A weak number could slow the rate increases. A strong one does the opposite.",
+   "s": [
+    {
+     "title": "BLS",
+     "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    }
+   ]
+  },
+  {
+   "d": "2027-01-12",
+   "t": "EIA oil outlook",
+   "w": "Shows whether Gulf supply is coming back or not.",
+   "s": [
+    {
+     "title": "EIA",
+     "url": "https://www.eia.gov/outlooks/steo/"
+    }
+   ]
+  },
+  {
+   "d": "2027-01-13",
+   "t": "December CPI",
+   "w": "The last big inflation reading before the Fed meets.",
+   "s": [
+    {
+     "title": "BLS",
+     "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    }
+   ]
+  },
+  {
+   "d": "2027-01-27",
+   "t": "Fed rate decision",
+   "w": "The meeting starts on Jan 26 and the decision lands on day two.",
+   "s": [
+    {
+     "title": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+   ]
+  }
+ ],
+ "sectorAsOf": "2026-12-18",
+ "sectorSrc": [
+  {
+   "title": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/sectors/"
+  },
+  {
+   "title": "LPL index table, Dec 18",
+   "url": "https://www.lpl.com/research/blog/weekly-market-performance-december-18-2026.html"
+  }
+ ],
+ "sectors": [
+  {
+   "n": "Communication Services",
+   "etf": "XLC"
+  },
+  {
+   "n": "Consumer Discretionary",
+   "etf": "XLY"
+  },
+  {
+   "n": "Consumer Staples",
+   "etf": "XLP"
+  },
+  {
+   "n": "Energy",
+   "etf": "XLE"
+  },
+  {
+   "n": "Financials",
+   "etf": "XLF"
+  },
+  {
+   "n": "Health Care",
+   "etf": "XLV"
+  },
+  {
+   "n": "Industrials",
+   "etf": "XLI"
+  },
+  {
+   "n": "Information Technology",
+   "etf": "XLK"
+  },
+  {
+   "n": "Materials",
+   "etf": "XLB"
+  },
+  {
+   "n": "Real Estate",
+   "etf": "XLRE"
+  },
+  {
+   "n": "Utilities",
+   "etf": "XLU"
+  }
+ ],
+ "brent": {
+  "n": "Brent oil",
+  "v": "$90.65",
+  "c": -3.5
+ }
+}
